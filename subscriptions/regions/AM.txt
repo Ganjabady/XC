@@ -1,2 +1,4 @@
-vless://ba373a70-295f-482d-a471-8bc17b54e23b@2.56.207.123:443?sni=ironlark.xyz&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2320437%20%7C%20%40V2XCore%20%F0%9F%8E%AF
-vless://5e610f80-fc6a-479d-8621-b672355b96a1@77.91.68.117:443?sni=cf-1rm.pages.dev&type=ws&host=cf-1rm.pages.dev&path=/fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2321770%20%7C%20%40V2XCore%20%F0%9F%9A%80
+vless://ba373a70-295f-482d-a471-8bc17b54e23b@2.56.207.123:443?sni=ironlark.xyz&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2320620%20%7C%20%40V2XCore%20%F0%9F%8E%AF
+vless://65e6ce01-105c-4c53-b93e-2a3a9b7ab631@88.218.94.135:2053?mode=gun&security=reality&encryption=none&pbk=II3B4t8G_pXk56OuQO0x2UtXOU2WdazFfIElfnQCYGs&fp=chrome&type=grpc&serviceName=eclipse&sni=www.apple.com&sid=35f7730dd4269c5d#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2321305%20%7C%20%40V2XCore%20%F0%9F%94%B0
+vless://5e610f80-fc6a-479d-8621-b672355b96a1@77.91.68.117:443?sni=cf-1rm.pages.dev&type=ws&host=cf-1rm.pages.dev&path=/fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2321337%20%7C%20%40V2XCore%20%F0%9F%9A%80
+vless://5af36049-9035-e0ff-2068-fe92987e5b17@adw.dovmav.ir:8080?sni=graphs.4cdn.de&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2322097%20%7C%20t.me/V2XCore%20%F0%9F%94%A5

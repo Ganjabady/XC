@@ -1,4 +1,10 @@
-hysteria2://Telegram@179.61.138.145:443?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%2317439%20%7C%20%40V2XCore%20%F0%9F%9A%80
-hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?insecure=0&sni=fiproxy1.lockdwn.com&obfs=salamander&obfs-password=uw9b2qq5rx#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%2319354%20%7C%20%40V2XCore%20%E2%9A%A1%EF%B8%8F
-hysteria2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443?sni=sky1.tw.fastline0927.com#%F0%9F%87%B9%F0%9F%87%BC%20TW%20%2320456%20%7C%20t.me/V2XCore%20%E2%9A%A1%EF%B8%8F
-hysteria2://h_JYIv3UPQtWnndOyzshsUNJ@cn2.jp.fastline0927.com:443?sni=cn2.jp.fastline0927.com#%F0%9F%87%AF%F0%9F%87%B5%20JP%20%2320584%20%7C%20t.me/V2XCore%20%F0%9F%92%8E
+hysteria2://RZFRJEdyQQ3JKgYhzhXjhuX1@143.203.81.124:443?insecure=1&sni=us1.fastline0927.com#%F0%9F%87%BA%F0%9F%87%B8%20US%20%2316307%20%7C%20%40V2XCore%20%E2%9C%A8
+hysteria2://Telegram@179.61.138.145:443?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%2319461%20%7C%20%40V2XCore%20%F0%9F%94%B0
+hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?insecure=0&sni=fiproxy1.lockdwn.com&obfs=salamander&obfs-password=uw9b2qq5rx#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%2320008%20%7C%20%40V2XCore%20%F0%9F%8E%AF
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.23.242:443?sni=se-reserv.alderfield.apruxdomain.xyz#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%2320130%20%7C%20%40V2XCore%20%F0%9F%94%A5
+hysteria2://h_JYIv3UPQtWnndOyzshsUNJ@cn2.jp.fastline0927.com:443?sni=cn2.jp.fastline0927.com#%F0%9F%87%AF%F0%9F%87%B5%20JP%20%2320378%20%7C%20%40V2XCore%20%F0%9F%94%B0
+hysteria2://LYJ3SvPxkqdHy1HvgeJcPfFU@kd1.kr.fastline0927.com:443?insecure=1&sni=kd1.kr.fastline0927.com#%F0%9F%87%B0%F0%9F%87%B7%20KR%20%2320538%20%7C%20t.me/V2XCore%20%F0%9F%91%91
+hysteria2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443?insecure=1&sni=sky1.tw.fastline0927.com#%F0%9F%87%B9%F0%9F%87%BC%20TW%20%2320848%20%7C%20t.me/V2XCore%20%F0%9F%91%91
+hysteria2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443?sni=sky1.tw.fastline0927.com#%F0%9F%87%B9%F0%9F%87%BC%20TW%20%2320894%20%7C%20t.me/V2XCore%20%F0%9F%92%8E
+hysteria2://h_JYIv3UPQtWnndOyzshsUNJ@cn2.jp.fastline0927.com:443?insecure=1&sni=cn2.jp.fastline0927.com#%F0%9F%87%AF%F0%9F%87%B5%20JP%20%2321128%20%7C%20t.me/V2XCore%20%E2%9A%9C%EF%B8%8F
+hysteria2://self@vps.wannian.fun:443?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8%20US%20%2321220%20%7C%20t.me/V2XCore%20%F0%9F%94%B0

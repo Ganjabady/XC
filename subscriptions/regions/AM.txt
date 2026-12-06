@@ -1,3 +1,5 @@
-vless://ba373a70-295f-482d-a471-8bc17b54e23b@2.56.207.123:443?sni=ironlark.xyz&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2319962%20%7C%20%40V2XCore%20%F0%9F%91%91
-vless://5e610f80-fc6a-479d-8621-b672355b96a1@77.91.68.117:443?sni=cf-1rm.pages.dev&type=ws&host=cf-1rm.pages.dev&path=/fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2320016%20%7C%20t.me/V2XCore%20%F0%9F%94%B0
-vless://5af36049-9035-e0ff-2068-fe92987e5b17@adw.dovmav.ir:8080?security=reality&encryption=none&pbk=VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=graphs.4cdn.de&sid=9aedd2b94769#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2321709%20%7C%20%40V2XCore%20%F0%9F%8E%AF
+vless://ba373a70-295f-482d-a471-8bc17b54e23b@2.56.207.123:443?sni=ironlark.xyz&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2319874%20%7C%20t.me/V2XCore%20%F0%9F%92%8E
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@88.218.92.205:443?allowInsecure=1&sni=0o3vr2n5k2.bpuk2026.top#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2321368%20%7C%20t.me/V2XCore%20%E2%9A%A1%EF%B8%8F
+vless://5e610f80-fc6a-479d-8621-b672355b96a1@77.91.68.117:443?sni=cf-1rm.pages.dev&type=ws&host=cf-1rm.pages.dev&path=/fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2321379%20%7C%20%40V2XCore%20%F0%9F%91%91
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@88.218.92.205:443?allowInsecure=1&sni=0o3vr2n5k2.bpuk2026.top&type=ws&host=0o3vr2n5k2.bpuk2026.top&path=/images#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2321409%20%7C%20%40V2XCore%20%F0%9F%8E%AF
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@88.218.92.205:443?security=tls&sni=0o3vr2n5k2.bpuk2026.top#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2321413%20%7C%20%40V2XCore%20%F0%9F%92%8E

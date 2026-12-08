@@ -1,2 +1,2 @@
-vless://ba373a70-295f-482d-a471-8bc17b54e23b@2.56.207.123:443?sni=ironlark.xyz&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2320806%20%7C%20t.me/V2XCore%20%F0%9F%9A%80
-vless://5e610f80-fc6a-479d-8621-b672355b96a1@77.91.68.117:443?sni=cf-1rm.pages.dev&type=ws&host=cf-1rm.pages.dev&path=/fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2321519%20%7C%20%40V2XCore%20%F0%9F%91%91
+vless://ba373a70-295f-482d-a471-8bc17b54e23b@2.56.207.123:443?sni=ironlark.xyz&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2320132%20%7C%20t.me/V2XCore%20%F0%9F%94%A5
+vless://5e610f80-fc6a-479d-8621-b672355b96a1@77.91.68.117:443?sni=cf-1rm.pages.dev&type=ws&host=cf-1rm.pages.dev&path=/fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2321768%20%7C%20t.me/V2XCore%20%F0%9F%9A%80

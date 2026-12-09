@@ -1,1 +1,1 @@
-vless://f439e4fe-139b-4882-ad8b-a16176d09c88@94.20.141.53:443?sni=eu63.cdn77.icu&fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%BF%20AZ%20%2320377%20%7C%20t.me/V2XCore%20%E2%9A%9C%EF%B8%8F
+vless://f439e4fe-139b-4882-ad8b-a16176d09c88@94.20.141.53:443?sni=eu63.cdn77.icu&fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%BF%20AZ%20%2321259%20%7C%20%40V2XCore%20%E2%9C%A8

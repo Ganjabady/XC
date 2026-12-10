@@ -1,8 +1,7 @@
-anytls://01a2471c-8430-7592-81d4-f7ae9bfa2a00@gb002.fjolskylduoryggisverndar.com:443?security=tls&type=tcp&headerType=none#%F0%9F%87%AC%F0%9F%87%A7%20GB%20%2320354%20%7C%20%40V2XCore%20%F0%9F%92%8E
-anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443?security=tls&sni=docs.microsoft.com&insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20HK%20%2322001%20%7C%20%40V2XCore%20%E2%9A%9C%EF%B8%8F
-anytls://0324fbc29561@a54ge.df6h451rh.xin:443?security=tls&sni=docs.microsoft.com&fp=chrome&type=tcp&headerType=none#%F0%9F%87%B9%F0%9F%87%BC%20TW%20%2322075%20%7C%20t.me/V2XCore%20%F0%9F%91%91
-anytls://0324fbc29561@mfjh645drfj1dr6j5.df6h451rh.xin:443?security=tls&sni=px.ads.linkedin.com&fp=chrome&insecure=1&type=tcp#%F0%9F%87%B9%F0%9F%87%BC%20TW%20%2322144%20%7C%20t.me/V2XCore%20%E2%9A%9C%EF%B8%8F
-anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?security=tls&sni=docs.microsoft.com&insecure=1#%F0%9F%87%B9%F0%9F%87%BC%20TW%20%2322151%20%7C%20t.me/V2XCore%20%F0%9F%94%A5
-anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?insecure=1&sni=images.ctfassets.net&fp=chrome&security=tls#%F0%9F%87%AD%F0%9F%87%B0%20HK%20%2322234%20%7C%20t.me/V2XCore%20%F0%9F%92%8E
-anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?security=tls&sni=images.ctfassets.net&fp=chrome&type=tcp&headerType=none#%F0%9F%87%AD%F0%9F%87%B0%20HK%20%2322268%20%7C%20%40V2XCore%20%F0%9F%8E%AF
-anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?security=tls&sni=images.ctfassets.net&insecure=1#%F0%9F%87%B9%F0%9F%87%BC%20TW%20%2322278%20%7C%20%40V2XCore%20%F0%9F%94%A5
+anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?security=tls&sni=docs.microsoft.com&insecure=1#%F0%9F%87%B9%F0%9F%87%BC%20TW%20%2322222%20%7C%20%40V2XCore%20%F0%9F%8E%AF
+anytls://0324fbc29561@a54ge.df6h451rh.xin:443?security=tls&sni=docs.microsoft.com&fp=chrome&type=tcp&headerType=none#%F0%9F%87%B9%F0%9F%87%BC%20TW%20%2322231%20%7C%20t.me/V2XCore%20%E2%9C%A8
+anytls://0324fbc29561@mfjh645drfj1dr6j5.df6h451rh.xin:443?security=tls&sni=px.ads.linkedin.com&fp=chrome&insecure=1&type=tcp#%F0%9F%87%B9%F0%9F%87%BC%20TW%20%2322330%20%7C%20t.me/V2XCore%20%E2%9A%A1%EF%B8%8F
+anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?security=tls&sni=images.ctfassets.net&fp=chrome&type=tcp&headerType=none#%F0%9F%87%AD%F0%9F%87%B0%20HK%20%2322360%20%7C%20t.me/V2XCore%20%E2%9A%A1%EF%B8%8F
+anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?security=tls&sni=images.ctfassets.net&insecure=1#%F0%9F%87%B9%F0%9F%87%BC%20TW%20%2322388%20%7C%20%40V2XCore%20%F0%9F%91%91
+anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443?security=tls&sni=docs.microsoft.com&insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20HK%20%2322390%20%7C%20t.me/V2XCore%20%F0%9F%8E%AF
+anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?insecure=1&sni=images.ctfassets.net&fp=chrome&security=tls#%F0%9F%87%AD%F0%9F%87%B0%20HK%20%2322392%20%7C%20t.me/V2XCore%20%F0%9F%8E%AF

@@ -1,6 +1,2 @@
-vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@103.114.201.154:443?&security=tls&fp=chrome&sni=snip.edgeoneai.cc.cd&type=ws&headerType=none&host=snip.edgeoneai.cc.cd&path=%2F#%F0%9F%87%B9%F0%9F%87%AD%20TH%20%2321555%20%7C%20t.me/V2XCore%20%F0%9F%94%B0
-socks5://route164JIa2CBPxfy:VAwyJQX0iKMJiyCw5UVK9wGH@103.14.164.30:42000#%F0%9F%87%B9%F0%9F%87%AD%20TH%20%2321575%20%7C%20t.me/V2XCore%20%F0%9F%94%B0
-vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@103.107.53.42:443?&security=tls&fp=chrome&sni=snip.edgeoneai.cc.cd&type=ws&headerType=none&host=snip.edgeoneai.cc.cd&path=%2F#%F0%9F%87%B9%F0%9F%87%AD%20TH%20%2321580%20%7C%20t.me/V2XCore%20%F0%9F%8E%AF
-socks5://route164JIa2CBPxfy:VAwyJQX0iKMJiyCw5UVK9wGH@103.14.164.202:42000#%F0%9F%87%B9%F0%9F%87%AD%20TH%20%2321582%20%7C%20%40V2XCore%20%F0%9F%91%91
-vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@45.150.131.246:443?sni=v1n4.11676767.xyz&type=ws&host=v1n4.11676767.xyz&path=/pdf/out.htmlfp=chrome&security=tls#%F0%9F%87%B9%F0%9F%87%AD%20TH%20%2321672%20%7C%20t.me/V2XCore%20%F0%9F%8E%AF
-vless://2eadb97f-bba4-4471-8d55-bd461525a2dc@45.150.131.246:443?&security=tls&fp=chrome&sni=eded-52n.pages.dev&type=ws&headerType=none&host=eded-52n.pages.dev&path=%2F#%F0%9F%87%B9%F0%9F%87%AD%20TH%20%2321713%20%7C%20t.me/V2XCore%20%F0%9F%92%8E
+vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@103.107.53.42:443?&security=tls&fp=chrome&sni=snip.edgeoneai.cc.cd&type=ws&headerType=none&host=snip.edgeoneai.cc.cd&path=%2F#%F0%9F%87%B9%F0%9F%87%AD%20TH%20%2321228%20%7C%20t.me/V2XCore%20%E2%9C%A8
+vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@103.114.201.154:443?&security=tls&fp=chrome&sni=snip.edgeoneai.cc.cd&type=ws&headerType=none&host=snip.edgeoneai.cc.cd&path=%2F#%F0%9F%87%B9%F0%9F%87%AD%20TH%20%2321271%20%7C%20%40V2XCore%20%E2%9A%9C%EF%B8%8F

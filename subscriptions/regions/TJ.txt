@@ -1,1 +1,1 @@
-vless://8e85752d-c04f-427d-9d70-b10d144c8492@144.31.129.99:4243?security=reality&type=grpc&mode=gun&serviceName=ns&packetEncoding=xudp&sni=fi.convert-cloud.guru&fp=firefox&pbk=vCHucdoD_m-TKVHS7si1akKgP6r4dvTLUX8y1TTZQG4#%F0%9F%87%B9%F0%9F%87%AF%20TJ%20%237859%20%7C%20t.me/V2XCore%20%E2%9C%A8
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@186.241.190.7:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%F0%9F%87%B9%F0%9F%87%AF%20TJ%20%2318042%20%7C%20t.me/V2XCore%20%F0%9F%92%8E

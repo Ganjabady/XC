@@ -1,1 +1,1 @@
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@186.241.190.7:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%F0%9F%87%B9%F0%9F%87%AF%20TJ%20%2318042%20%7C%20t.me/V2XCore%20%F0%9F%92%8E
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@186.241.190.7:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%F0%9F%87%B9%F0%9F%87%AF%20TJ%20%2317926%20%7C%20%40V2XCore%20%F0%9F%9A%80

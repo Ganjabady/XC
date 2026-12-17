@@ -1,1 +1,3 @@
-vmess://8e93b009-f1af-448a-b8ef-b110849a35f0@43.130.35.53:10087?encryption=auto&amp;security=none&amp;type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%2313680%20%7C%20t.me/V2XCore%20%F0%9F%94%B0
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@185.222.203.6:11371?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2320191%20%7C%20t.me/V2XCore%20%E2%9C%A8
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@172.111.130.8:1270?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#%F0%9F%87%B7%F0%9F%87%B4%20RO%20%2320694%20%7C%20%40V2XCore%20%F0%9F%94%A5
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@168.222.66.15:11371?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20%2321656%20%7C%20t.me/V2XCore%20%E2%9A%9C%EF%B8%8F

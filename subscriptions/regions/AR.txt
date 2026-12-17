@@ -1,6 +1,6 @@
-vless://04c808e2-0b59-47b0-a54b-32fc7ef1c902@131.255.6.88:443?&sni=free.cndyw.ggff.net&type=ws&headerType=none&host=free.cndyw.ggff.net&path=pyip%3Dbpb.yousef.isegaro.comfp%3Drandomsecurity%3Dtls#%F0%9F%87%A6%F0%9F%87%B7%20AR%20%2321611%20%7C%20t.me/V2XCore%20%F0%9F%92%8E
-vless://9be9e1e4-d1fc-4423-b22d-cd07a4381acb@131.255.6.88:443?sni=cj1-e06.pages.dev&type=ws&host=cj1-e06.pages.dev&path=/?ed=2560fp=random&security=tls#%F0%9F%87%A6%F0%9F%87%B7%20AR%20%2321698%20%7C%20t.me/V2XCore%20%F0%9F%94%B0
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.22.83.129:19999#%F0%9F%87%A6%F0%9F%87%B7%20AR%20%2321746%20%7C%20%40V2XCore%20%F0%9F%92%8E
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.9:19999#%F0%9F%87%A6%F0%9F%87%B7%20AR%20%2321747%20%7C%20t.me/V2XCore%20%E2%9C%A8
-vless://3b940e86-7b0d-40da-acf1-12d334e41023@151.101.216.11:80?type=ws&encryption=none&flow=&host=Fastapi.Org&path=/&ed=2560&eh=Sec-WebSocket-Protocol#%F0%9F%87%A6%F0%9F%87%B7%20AR%20%2321753%20%7C%20t.me/V2XCore%20%F0%9F%8E%AF
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.22.83.129:19999#%F0%9F%87%A6%F0%9F%87%B7%20AR%20%2321853%20%7C%20t.me/V2XCore%20%F0%9F%94%B0
+vless://04c808e2-0b59-47b0-a54b-32fc7ef1c902@131.255.6.88:443?&sni=free.cndyw.ggff.net&type=ws&headerType=none&host=free.cndyw.ggff.net&path=pyip%3Dbpb.yousef.isegaro.comfp%3Drandomsecurity%3Dtls#%F0%9F%87%A6%F0%9F%87%B7%20AR%20%2322045%20%7C%20%40V2XCore%20%F0%9F%94%A5
+vless://9be9e1e4-d1fc-4423-b22d-cd07a4381acb@131.255.6.88:443?sni=cj1-e06.pages.dev&type=ws&host=cj1-e06.pages.dev&path=/?ed=2560fp=random&security=tls#%F0%9F%87%A6%F0%9F%87%B7%20AR%20%2322058%20%7C%20%40V2XCore%20%F0%9F%9A%80
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.22.83.129:19999#%F0%9F%87%A6%F0%9F%87%B7%20AR%20%2322139%20%7C%20t.me/V2XCore%20%E2%9A%9C%EF%B8%8F
+vless://3b940e86-7b0d-40da-acf1-12d334e41023@151.101.216.11:80?type=ws&encryption=none&flow=&host=Fastapi.Org&path=/&ed=2560&eh=Sec-WebSocket-Protocol#%F0%9F%87%A6%F0%9F%87%B7%20AR%20%2322209%20%7C%20t.me/V2XCore%20%F0%9F%94%B0
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.22.83.129:19999#%F0%9F%87%A6%F0%9F%87%B7%20AR%20%2322269%20%7C%20t.me/V2XCore%20%F0%9F%94%B0
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.9:19999#%F0%9F%87%A6%F0%9F%87%B7%20AR%20%2322310%20%7C%20t.me/V2XCore%20%F0%9F%9A%80

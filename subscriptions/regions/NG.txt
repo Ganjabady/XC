@@ -1,1 +1,2 @@
-trojan://600421cf-11d7-429f-a65b-c30397f1bc03@103.97.91.17:443?security=tls&sni=la.freeguard.org#%F0%9F%87%B3%F0%9F%87%AC%20NG%20%2312755%20%7C%20t.me/V2XCore%20%F0%9F%91%91
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@31.57.98.7:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%F0%9F%87%B3%F0%9F%87%AC%20NG%20%2322030%20%7C%20t.me/V2XCore%20%F0%9F%94%A5
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@31.57.98.7:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%F0%9F%87%B3%F0%9F%87%AC%20NG%20%2322037%20%7C%20t.me/V2XCore%20%F0%9F%94%B0

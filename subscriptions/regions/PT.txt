@@ -1,4 +1,7 @@
-vless://3b940e86-7b0d-40da-acf1-12d334e41023@146.75.88.11:80?type=ws&host=Fastapi.Org&path=#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2319720%20%7C%20%40V2XCore%20%E2%9C%A8
-vless://7K8ckQ9Odjv5ya@185.138.89.162:443?security=reality&encryption=none&pbk=I_PJRjRaDOYVO33p3dyMruZwyMAnvt1rG74NCZ2iXUY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.heise.de&sid=8a2a4eb0#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2319744%20%7C%20t.me/V2XCore%20%E2%9A%A1%EF%B8%8F
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.231.233.146:19999#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2320464%20%7C%20t.me/V2XCore%20%F0%9F%92%8E
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.231.233.146:19999#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2320916%20%7C%20%40V2XCore%20%F0%9F%92%8E
+vless://3b940e86-7b0d-40da-acf1-12d334e41023@146.75.88.11:80?type=ws&host=Fastapi.Org&path=#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2319191%20%7C%20t.me/V2XCore%20%F0%9F%91%91
+vless://7K8ckQ9Odjv5ya@185.138.89.162:443?security=reality&encryption=none&pbk=I_PJRjRaDOYVO33p3dyMruZwyMAnvt1rG74NCZ2iXUY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.heise.de&sid=8a2a4eb0#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2320069%20%7C%20%40V2XCore%20%F0%9F%92%8E
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.222.203.7:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2320536%20%7C%20t.me/V2XCore%20%F0%9F%9A%80
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.222.203.7:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2320561%20%7C%20t.me/V2XCore%20%F0%9F%8E%AF
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.222.203.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2320712%20%7C%20%40V2XCore%20%F0%9F%94%B0
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.231.233.146:19999#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2320957%20%7C%20t.me/V2XCore%20%F0%9F%94%A5
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.231.233.146:19999#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2320989%20%7C%20%40V2XCore%20%F0%9F%94%B0

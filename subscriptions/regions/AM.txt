@@ -1,4 +1,4 @@
-vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?sni=es1.efv.me&fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2322715%20%7C%20%40V2XCore%20%F0%9F%94%B0
-vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?&security=tls&fp=chrome&sni=es1.efv.me&type=xhttp#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2322864%20%7C%20%40V2XCore%20%F0%9F%8E%AF
-vless://ba373a70-295f-482d-a471-8bc17b54e23b@2.56.207.123:443?sni=ironlark.xyz&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2322902%20%7C%20%40V2XCore%20%F0%9F%9A%80
-vless://5e610f80-fc6a-479d-8621-b672355b96a1@77.91.68.117:443?sni=cf-1rm.pages.dev&type=ws&host=cf-1rm.pages.dev&path=/fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2322946%20%7C%20%40V2XCore%20%F0%9F%92%8E
+vless://ba373a70-295f-482d-a471-8bc17b54e23b@2.56.207.123:443?sni=ironlark.xyz&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2322351%20%7C%20%40V2XCore%20%E2%9A%A1%EF%B8%8F
+vless://5e610f80-fc6a-479d-8621-b672355b96a1@77.91.68.117:443?sni=cf-1rm.pages.dev&type=ws&host=cf-1rm.pages.dev&path=/fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2322443%20%7C%20%40V2XCore%20%F0%9F%92%8E
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?sni=es1.efv.me&fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2322960%20%7C%20%40V2XCore%20%F0%9F%9A%80
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3&host=es1.efv.me&packetEncoding=xudp&sni=es1.efv.me&fp=chrome&mode=stream-one&encryption=none#%F0%9F%87%A6%F0%9F%87%B2%20AM%20%2322966%20%7C%20%40V2XCore%20%E2%9C%A8

@@ -1,2 +1,4 @@
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#%F0%9F%87%B8%F0%9F%87%AC%20SG%20%2321432%20%7C%20t.me/V2XCore%20%F0%9F%91%91
-hysteria2://1798449136@84.38.185.57:443?insecure=1&sni=us3.lumacache.com&obfs=salamander&obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d#%F0%9F%87%B7%F0%9F%87%BA%20RU%20%2322553%20%7C%20t.me/V2XCore%20%F0%9F%91%91
+hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?insecure=0&sni=fiproxy1.lockdwn.com&obfs=salamander&obfs-password=uw9b2qq5rx#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%2319214%20%7C%20t.me/V2XCore%20%F0%9F%8E%AF
+hysteria2://0c89122e-8757-4e76-bae2-c3b47d581b53@204.115.18.151:8443?insecure=1&sni=hk01.static-s3.org#%F0%9F%87%AD%F0%9F%87%B0%20HK%20%2319855%20%7C%20t.me/V2XCore%20%E2%9C%A8
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#%F0%9F%87%B8%F0%9F%87%AC%20SG%20%2321576%20%7C%20t.me/V2XCore%20%F0%9F%92%8E
+hysteria2://1798449136@84.38.185.57:443?insecure=1&sni=us3.lumacache.com&obfs=salamander&obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d#%F0%9F%87%B7%F0%9F%87%BA%20RU%20%2321992%20%7C%20t.me/V2XCore%20%F0%9F%92%8E

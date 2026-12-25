@@ -1,6 +1,5 @@
-vless://7K8ckQ9Odjv5ya@185.138.89.162:443?security=reality&encryption=none&pbk=I_PJRjRaDOYVO33p3dyMruZwyMAnvt1rG74NCZ2iXUY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.heise.de&sid=8a2a4eb0#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2320700%20%7C%20t.me/V2XCore%20%E2%9A%9C%EF%B8%8F
-vless://3b940e86-7b0d-40da-acf1-12d334e41023@146.75.88.11:80?type=ws&host=Fastapi.Org&path=#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2320821%20%7C%20%40V2XCore%20%F0%9F%94%A5
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.231.233.146:19999#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2321377%20%7C%20t.me/V2XCore%20%E2%9A%9C%EF%B8%8F
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.231.233.146:19999#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2321425%20%7C%20t.me/V2XCore%20%E2%9A%A1%EF%B8%8F
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.222.203.7:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2322513%20%7C%20%40V2XCore%20%F0%9F%9A%80
-http://@149.22.86.14:443?tls=true#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2322528%20%7C%20%40V2XCore%20%F0%9F%8E%AF
+vless://7K8ckQ9Odjv5ya@185.138.89.162:443?security=reality&encryption=none&pbk=I_PJRjRaDOYVO33p3dyMruZwyMAnvt1rG74NCZ2iXUY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.heise.de&sid=8a2a4eb0#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2319586%20%7C%20%40V2XCore%20%F0%9F%91%91
+vless://3b940e86-7b0d-40da-acf1-12d334e41023@146.75.88.11:80?type=ws&host=Fastapi.Org&path=#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2319842%20%7C%20t.me/V2XCore%20%F0%9F%94%A5
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.231.233.146:19999#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2320614%20%7C%20t.me/V2XCore%20%F0%9F%94%A5
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.231.233.146:19999#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2320786%20%7C%20%40V2XCore%20%E2%9C%A8
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.222.203.7:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%F0%9F%87%B5%F0%9F%87%B9%20PT%20%2321913%20%7C%20%40V2XCore%20%F0%9F%91%91
